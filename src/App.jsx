@@ -869,7 +869,7 @@ function App() {
                 </div>
 
                 <a
-                  href="mailto:sandeep22nandakumar@gmail.com"
+                  href="mailto:sandeeepnandakumar@gmail.com"
                   className="btn btn-orange contact-button"
                 >
                   Send Me an Email
