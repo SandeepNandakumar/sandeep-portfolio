@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title description">
+  <title id="title">Developer workspace illustration</title>
+  <desc id="description">A warm, dimensional illustration of a laptop displaying code on a dark developer desk.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21130f"/>
+      <stop offset=".55" stop-color="#100b09"/>
+      <stop offset="1" stop-color="#080707"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx=".51" cy=".45" r=".56">
+      <stop offset="0" stop-color="#ff6a2a" stop-opacity=".29"/>
+      <stop offset=".52" stop-color="#c94a20" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#100b09" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenFrame" x1=".1" y1="0" x2=".95" y2="1">
+      <stop stop-color="#493027"/>
+      <stop offset=".4" stop-color="#251812"/>
+      <stop offset="1" stop-color="#120d0b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17100d"/>
+      <stop offset="1" stop-color="#0b0908"/>
+    </linearGradient>
+    <linearGradient id="keyboard" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#634231"/>
+      <stop offset=".14" stop-color="#332118"/>
+      <stop offset="1" stop-color="#17100d"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b241b"/>
+      <stop offset=".5" stop-color="#21140f"/>
+      <stop offset="1" stop-color="#120d0b"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".32" cy=".25" r=".8">
+      <stop stop-color="#ffd0ad"/>
+      <stop offset=".28" stop-color="#ff9a61"/>
+      <stop offset=".72" stop-color="#d65225"/>
+      <stop offset="1" stop-color="#622b1d"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffb18a" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ff6a2a" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="softShadow" x="-.3" y="-.3" width="1.6" height="1.8">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".45"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow" x="-.8" y="-.8" width="2.6" height="2.6">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#background)"/>
+  <ellipse cx="414" cy="454" rx="340" ry="370" fill="url(#ambient)"/>
+  <ellipse cx="421" cy="850" rx="300" ry="54" fill="#ff6a2a" opacity=".13" filter="url(#glow)"/>
+
+  <g fill="none" stroke="#ffb18a" stroke-opacity=".14">
+    <ellipse cx="405" cy="484" rx="314" ry="230" transform="rotate(-17 405 484)"/>
+    <ellipse cx="405" cy="484" rx="270" ry="198" transform="rotate(22 405 484)" stroke-opacity=".08"/>
+  </g>
+
+  <path d="M92 802h616v34H92z" fill="#090807" opacity=".65"/>
+  <path d="M111 785h578l38 40H73z" fill="url(#desk)" stroke="#ffb18a" stroke-opacity=".13"/>
+  <path d="M115 788h568" stroke="#ffb18a" stroke-opacity=".22"/>
+  <path d="M146 826h505l-34 74H183z" fill="#120d0b" stroke="#ffb18a" stroke-opacity=".1"/>
+  <path d="M191 900h424" stroke="#ff6a2a" stroke-opacity=".18"/>
+
+  <g opacity=".95">
+    <path d="M152 526c-18-30-14-77 10-103 10-11 25-18 39-12 16 6 22 26 19 43-4 18-16 32-25 48-7 12-10 29-8 43z" fill="#38231a"/>
+    <path d="M160 525c-13-25-10-63 9-84 7-8 16-13 25-10 11 4 15 18 13 30-3 15-12 26-19 38-5 9-8 18-8 28z" fill="url(#orb)" opacity=".8"/>
+    <path d="M178 546v-18" stroke="#ffb18a" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(610 245) rotate(12)">
+    <path d="M0 26 32 8l33 18v38L32 83 0 64z" fill="#20140f" stroke="#ffb18a" stroke-opacity=".5"/>
+    <path d="m32 8 1 37 32 19V26z" fill="#ff6a2a" fill-opacity=".26"/>
+    <path d="M0 26 33 45l32-19M33 45v38" fill="none" stroke="#ffb18a" stroke-opacity=".62"/>
+  </g>
+
+  <g transform="translate(107 358) rotate(-8)">
+    <rect width="116" height="44" rx="12" fill="url(#glass)" stroke="#ffb18a" stroke-opacity=".45"/>
+    <circle cx="18" cy="22" r="4" fill="#ff6a2a"/>
+    <text x="34" y="27" fill="#f5e9e1" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">C#</text>
+  </g>
+
+  <g transform="translate(612 479) rotate(8)">
+    <rect width="112" height="42" rx="12" fill="#20140f" stroke="#ffb18a" stroke-opacity=".38"/>
+    <circle cx="18" cy="21" r="4" fill="#ff6a2a"/>
+    <text x="34" y="26" fill="#f5e9e1" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".8">.NET</text>
+  </g>
+
+  <circle cx="630" cy="352" r="31" fill="url(#orb)" opacity=".88"/>
+  <circle cx="630" cy="352" r="45" fill="none" stroke="#ffb18a" stroke-opacity=".15"/>
+  <circle cx="201" cy="678" r="8" fill="#ffb18a" opacity=".7"/>
+  <circle cx="594" cy="672" r="5" fill="#ff6a2a"/>
+
+  <g filter="url(#softShadow)">
+    <path d="m214 244 391-15 25 341-438 18z" fill="url(#screenFrame)" stroke="#ffb18a" stroke-opacity=".5" stroke-width="2"/>
+    <path d="m232 262 358-13 20 296-396 16z" fill="url(#screen)" stroke="#ffb18a" stroke-opacity=".18"/>
+    <path d="m232 262 358-13 4 54-358 14z" fill="#21140f"/>
+    <circle cx="254" cy="283" r="4" fill="#ff6a2a"/>
+    <circle cx="268" cy="282" r="4" fill="#ffb18a" opacity=".7"/>
+    <circle cx="282" cy="281" r="4" fill="#f5e9e1" opacity=".3"/>
+    <text x="310" y="288" fill="#b9aea8" font-family="Segoe UI,Arial,sans-serif" font-size="11">Developer.cs</text>
+
+    <g font-family="Consolas,monospace" font-size="13">
+      <text x="259" y="354" fill="#ffb18a">public class</text>
+      <text x="354" y="354" fill="#f5e9e1">Developer</text>
+      <text x="259" y="382" fill="#b9aea8">{</text>
+      <text x="283" y="412" fill="#ffb18a">string</text>
+      <text x="337" y="412" fill="#f5e9e1">Role =</text>
+      <text x="391" y="412" fill="#ff8d58">".NET / Full-Stack";</text>
+      <text x="283" y="442" fill="#ffb18a">string</text>
+      <text x="337" y="442" fill="#f5e9e1">Focus =</text>
+      <text x="392" y="442" fill="#ff8d58">"ERP &amp; Web";</text>
+      <text x="283" y="472" fill="#ffb18a">build</text>
+      <text x="320" y="472" fill="#b9aea8">();</text>
+      <text x="259" y="502" fill="#b9aea8">}</text>
+    </g>
+
+    <path d="m422 591 4 58 112 18-7-68z" fill="#2a1b14" stroke="#ffb18a" stroke-opacity=".2"/>
+    <path d="m345 654 202-2 33 24-276 7z" fill="#2b1b14" stroke="#ffb18a" stroke-opacity=".14"/>
+
+    <path d="m192 586 438-18 85 105-606 20z" fill="url(#keyboard)" stroke="#ffb18a" stroke-opacity=".46" stroke-width="2"/>
+    <path d="m230 603 361-15 31 39-420 18z" fill="#17100d" stroke="#ffb18a" stroke-opacity=".18"/>
+    <g fill="#4a3024" stroke="#ffb18a" stroke-opacity=".17">
+      <path d="m248 608 34-1 6 8-35 2z"/><path d="m291 606 34-1 6 8-35 2z"/><path d="m334 604 34-1 6 8-35 2z"/><path d="m377 602 34-1 6 8-35 2z"/><path d="m420 600 34-1 6 8-35 2z"/><path d="m463 598 34-1 6 8-35 2z"/><path d="m506 596 34-1 6 8-35 2z"/><path d="m549 594 25-1 6 8-26 2z"/>
+      <path d="m260 623 37-1 7 9-38 2z"/><path d="m306 621 37-1 7 9-38 2z"/><path d="m352 619 37-1 7 9-38 2z"/><path d="m398 617 37-1 7 9-38 2z"/><path d="m444 615 37-1 7 9-38 2z"/><path d="m490 613 37-1 7 9-38 2z"/><path d="m536 611 37-1 7 9-38 2z"/>
+      <path d="m278 640 43-1 8 9-44 2z"/><path d="m330 638 43-1 8 9-44 2z"/><path d="m382 636 43-1 8 9-44 2z"/><path d="m434 634 43-1 8 9-44 2z"/><path d="m486 632 43-1 8 9-44 2z"/><path d="m538 630 43-1 8 9-44 2z"/>
+    </g>
+    <path d="m324 664 139-5 13 8-139 6z" fill="#634231" opacity=".72"/>
+    <path d="m311 697 370-12" stroke="#ffb18a" stroke-opacity=".42" stroke-width="2"/>
+  </g>
+
+  <path d="M133 746h538" stroke="#ff6a2a" stroke-opacity=".18"/>
+</svg>

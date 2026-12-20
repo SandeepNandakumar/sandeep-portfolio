@@ -1,27 +1,55 @@
-:root {
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #080707;
+  --color-paper-deep: #100b09;
+  --color-paper-light: #f5e9e1;
+  --color-surface: #17100d;
+  --color-elevated: #20140f;
+  --color-ink: #f8f5f2;
+  --color-ink-soft: #b9aea8;
+  --color-ink-muted: #8f827b;
+  --color-accent: #ff6a2a;
+  --color-accent-bright: #ff7a35;
+  --color-accent-deep: #c94a20;
+  --color-accent-light: #ffb18a;
+  --color-charcoal: #100b09;
+  --color-charcoal-soft: #17100d;
+  --color-border: rgb(255 255 255 / 10%);
+  --font-editorial: Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", Arial, sans-serif;
 }
 
-* {
-  box-sizing: border-box;
-}
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
 
-body {
-  min-width: 320px;
-  min-height: 100vh;
-  margin: 0;
-}
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
 
-::selection {
-  background: #f97316;
-  color: #fff;
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-paper);
+  }
 }

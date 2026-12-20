@@ -1,16 +1,47 @@
-# React + Vite
+# Sandeep N S — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, single-page portfolio for .NET and full-stack development work. It is built with React, Vite, Tailwind CSS v4, and a small custom stylesheet for the editorial artwork and motion effects.
 
-Currently, two official plugins are available:
+## Requirements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js 22 (Vite 8 requires Node.js 20.19+ or 22.12+)
+- npm
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm ci
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Other checks:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+npm run lint
+npm run build
+npm run preview
+```
+
+The production build is written to `dist/`.
+
+## Deployment
+
+The project is configured for Netlify in `netlify.toml`:
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Node.js: 22
+
+To enable automatic deployments, import the portfolio's Git repository into Netlify and authorize GitHub access. Netlify builds and deploys commits pushed to the connected branch. No environment variables or backend services are required.
+
+The site uses in-page hash links rather than client-side routes, so it does not need an SPA rewrite rule. It uses Vite's default root asset path and is ready to deploy at a domain root.
+
+Add a custom domain through Netlify's domain settings after choosing one. Once the production URL and a share image are available, add their absolute URLs as canonical and Open Graph image metadata in `index.html`.
+
+## Project structure
+
+- `src/App.jsx` — portfolio content, navigation, projects, and scroll-reveal behavior
+- `src/index.css` — Tailwind import, theme tokens, and base styles
+- `src/App.css` — portrait/project placeholders and reduced-motion-aware animations
+- `public/CV/` — downloadable CV files
+- `public/favicon.svg` — portfolio favicon
