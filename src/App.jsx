@@ -98,8 +98,18 @@ const projects = [
     title: "TastyBook",
     category: ".NET + React",
     description:
-      "A recipe management application that lets users explore and manage recipes, with a dedicated administration interface.",
-    technologies: ["React", "ASP.NET Core Web API", "SQL Server", "Axios"],
+      "A full-stack recipe management application for discovering and managing recipes, integrated with a separate admin application and a secure ASP.NET Core backend.",
+    technologies: [
+      "React",
+      "C#",
+      "ASP.NET Core Web API",
+      "ASP.NET Core MVC",
+      "Entity Framework Core",
+      "SQL Server",
+      "JWT",
+      "Bootstrap",
+    ],
+    liveDemo: "https://startling-monstera-5c1249.netlify.app/",
     github: "https://github.com/SandeepNandakumar/Recpie-Management-System",
     icon: "book",
     theme: "recipe",
@@ -353,15 +363,28 @@ function ProjectCard({ project, index }) {
             </li>
           ))}
         </ul>
-        <a
-          className="mt-auto inline-flex min-h-11 w-fit items-center gap-3 border-b border-ink/50 text-xs font-semibold text-ink transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-          href={project.github}
-          target="_blank"
-          rel="noreferrer"
-        >
-          View repository
-          <Icon name="arrow" className="size-4" />
-        </a>
+        <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3">
+          {project.liveDemo && (
+            <a
+              className="inline-flex min-h-11 items-center gap-3 border-b border-accent/50 text-xs font-semibold text-accent-light transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              href={project.liveDemo}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+              <Icon name="arrow" className="size-4" />
+            </a>
+          )}
+          <a
+            className="inline-flex min-h-11 items-center gap-3 border-b border-ink/50 text-xs font-semibold text-ink transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            href={project.github}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View repository
+            <Icon name="arrow" className="size-4" />
+          </a>
+        </div>
       </div>
     </article>
   );
